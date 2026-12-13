@@ -18,3 +18,10 @@
 
 # Modify hostname
 #sed -i 's/OpenWrt/P3TERX-Router/g' package/base-files/files/bin/config_generate
+
+# NOTE: the two source-tree fixes this script used to carry now live in the
+# fork that REPO_URL/REPO_BRANCH point at (mmc1987/lede, fix/iwinfo-ra-backend):
+#   - package/kernel/linux/modules/crypto.mk: MIPS32R2 chacha/poly1305 packaging
+#   - package/network/utils/iwinfo/patches/103-ra-missing-ops.patch
+#   - package/network/utils/iwinfo/patches/104-cli-null-safe-ops.patch
+#   - package/system/rpcd/patches/010-iwinfo-null-safe-ops.patch
